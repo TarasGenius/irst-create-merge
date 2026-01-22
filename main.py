@@ -6,10 +6,6 @@ app = FastAPI()
 # progres development
 # progres development
 # progres development
-# progres development
-# 2progres development
-# 2progres development
-# 2progres development
 
 @app.get("/")
 async def root():
